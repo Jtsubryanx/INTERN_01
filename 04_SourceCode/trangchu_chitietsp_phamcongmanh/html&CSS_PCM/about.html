@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1280">
+  <title>FYNITY – Về chúng tôi | Find Global Gear. Buy Local Safe.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" class="theme-toggle-input" hidden>
+  <input type="radio" name="country" id="country-vn" hidden checked>
+  <input type="radio" name="country" id="country-uk" hidden>
+  <input type="radio" name="country" id="country-us" hidden>
+  <div class="page" id="top">
+
+    <!-- ============ HEADER HAI TẦNG (DFYNE LAYOUT) ============ -->
+    <header class="site-header">
+      <div class="topbar">
+        <div class="topbar__inner">
+          <div class="topbar__deadline">
+            <img src="assets/figma/ic-plane.svg" width="14" height="14" alt="">
+            <span>Chuyến US/UK #46 chốt sổ sau:</span>
+            <strong>02 Ngày 14 Giờ</strong>
+          </div>
+          <p class="topbar__fee">Phí ghép chuyến cố định chỉ <span>207.000đ/món</span></p>
+          <img src="assets/figma/ic-dot.svg" width="9" height="9" alt="">
+          <p class="topbar__rate">1 USD = 25.400đ &nbsp;·&nbsp; 1 GBP = 32.500đ</p>
+          <div class="topbar__countries" aria-label="Chọn kho quốc gia">
+            <label for="country-vn">VN</label>
+            <span class="sep">|</span>
+            <label for="country-uk">UK</label>
+            <span class="sep">|</span>
+            <label for="country-us">US</label>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar">
+        <div class="navbar__inner">
+          <div class="navbar__left">
+            <div class="menu-hover-wrap">
+              <button type="button" class="burger-btn">☰ MENU</button>
+
+              <!-- ============ BURGER MEGA-MENU (:hover) ============ -->
+              <div class="mega-menu" aria-label="Menu điều hướng chính">
+                <div class="mega-menu__head">
+                  <span class="mega-menu__eyebrow">FYNITY NAVIGATION · GLOBAL GEAR, LOCAL PRICE</span>
+                </div>
+                <div class="mega-menu__grid">
+                  <div class="mega-col">
+                    <p class="mega-col__title">Khám phá</p>
+                    <ul class="mega-list">
+                      <li><a href="index.html">Trang chủ</a></li>
+                      <li><a href="#top" class="is-current">Về chúng tôi</a></li>
+                      <li><a href="index.html#trending">Sẵn kho SG 24h <span class="mega-list__badge">24h</span></a></li>
+                      <li><a href="index.html#trending">Lịch gom chuyến US/UK</a></li>
+                      <li><a href="index.html#safe-delivery">Chính sách đồng kiểm PIN</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="mega-col">
+                    <p class="mega-col__title">Thương hiệu</p>
+                    <ul class="mega-list">
+                      <li><a href="index.html#trending">Gymshark</a></li>
+                      <li><a href="index.html#trending">Dfyne</a></li>
+                      <li><a href="index.html#trending">Oner Active</a></li>
+                      <li><a href="index.html#trending">YoungLA</a></li>
+                      <li><a href="index.html#trending">Norda</a></li>
+                      <li><a href="index.html#trending">Tracksmith</a></li>
+                      <li><a href="index.html#trending">Alphalete</a></li>
+                      <li><a href="index.html#trending">Vuori</a></li>
+                      <li><a href="index.html#trending" class="mega-list__accent">Xem tất cả thương hiệu →</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="mega-col">
+                    <p class="mega-col__title">Danh mục</p>
+                    <ul class="mega-list">
+                      <li><a href="index.html#trending">Đồ tập Nữ (Leggings &amp; Bra)</a></li>
+                      <li><a href="index.html#trending">Đồ tập Nam (Áo thun &amp; Compression)</a></li>
+                      <li><a href="index.html#trending">Quần Short &amp; Jogger</a></li>
+                      <li><a href="index.html#trending">Giày chạy bộ / Trail</a></li>
+                      <li><a href="index.html#trending">Áo khoác &amp; Pump Cover</a></li>
+                      <li><a href="index.html#trending">Phụ kiện phòng tập</a></li>
+                    </ul>
+                  </div>
+
+                  <a href="chitietsanpham.html" class="mega-banner">
+                    <img class="mega-banner__img" src="assets/trangchu/seamless_impact_dfyne.jpg" alt="Black Friday đa hãng -30%">
+                    <div class="mega-banner__content">
+                      <div>
+                        <p class="mega-banner__tag">GLOBAL MULTI-BRAND SALE · UK &amp; US</p>
+                        <h3 class="mega-banner__title">BLACK FRIDAY ĐA HÃNG -30%</h3>
+                        <p class="mega-banner__desc">Gymshark · Dfyne · YoungLA · Norda — Áp thêm mã Creator -10%</p>
+                      </div>
+                      <span class="mega-banner__cta">Săn deal ngay →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navbar__center">
+            <a href="index.html" class="logo">FYNITY</a>
+          </div>
+          <div class="navbar__right">
+            <label class="search">
+              <img src="assets/figma/ic-search.svg" width="16" height="16" alt="">
+              <input type="text" placeholder="Tìm sản phẩm, hãng...">
+            </label>
+            <label for="theme-toggle" class="theme-toggle-btn" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
+              <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </label>
+            <a href="#" class="navbar__icon"><img src="assets/figma/ic-user.svg" width="21" height="21" alt="Tài khoản"></a>
+            <a href="#" class="navbar__icon"><img src="assets/figma/ic-heart-nav.svg" width="21" height="21" alt="Yêu thích"></a>
+            <a href="#" class="cart-btn" aria-label="Giỏ hàng">
+              <img src="assets/figma/ic-cart.svg" width="21" height="21" alt="">
+              <span class="cart-btn__count">0</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ============ NỘI DUNG VỀ CHÚNG TÔI ============ -->
+    <main class="about-main container">
+
+      <!-- KHỐI 1: HERO STORY & DẢI SỐ LIỆU UY TÍN -->
+      <section class="about-hero-wrap">
+        <div class="about-hero grid-12">
+          <div class="about-hero__content">
+            <span class="tag tag--orange">
+              <img src="assets/figma/ic-status-orange.svg" width="13" height="13" alt="">
+              VỀ FYNITY · FIND GLOBAL GEAR. BUY LOCAL SAFE.
+            </span>
+            <h1 class="about-hero__title">
+              Sinh ra để người tập tại Việt Nam mua đồ hãng không còn <span class="text-orange">lo âu.</span>
+            </h1>
+            <p class="about-hero__desc">
+              FYNITY ra đời để giúp cộng đồng Gym &amp; Running Việt Nam tiếp cận trực tiếp các thương hiệu Âu Mỹ như Gymshark, Dfyne, Oner Active, YoungLA và Norda.<br>
+              Mọi sản phẩm đều niêm yết giá web minh bạch, áp sẵn mã giảm giá Creator 10% và đi kèm quy trình giao nhận an toàn tuyệt đối.
+            </p>
+          </div>
+          <div class="about-hero__media">
+            <img src="assets/about/anh5.jpg" alt="Cộng đồng chạy bộ và tập luyện FYNITY">
+          </div>
+        </div>
+
+        <div class="about-metrics">
+          <article class="metric-card">
+            <span class="metric-card__num">100%</span>
+            <p class="metric-card__label">Hàng chính hãng đối chiếu Batch ID</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-card__num">7 Ngày</span>
+            <p class="metric-card__label">Gom chuyến bay cố định UK &amp; US</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-card__num">-10%</span>
+            <p class="metric-card__label">Tự động áp mã Creator quốc tế</p>
+          </article>
+          <article class="metric-card">
+            <span class="metric-card__num">4 Số</span>
+            <p class="metric-card__label">Mã PIN xác thực Shipper chống lừa COD</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- KHỐI 2: BẢNG ĐỐI CHIẾU -->
+      <section class="about-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 / SO SÁNH MINH BẠCH</p>
+            <h2 class="section-title">Tại sao chọn FYNITY?</h2>
+          </div>
+          <p class="section-note">Minh bạch từng đồng giá web &amp; từng khâu giao nhận</p>
+        </div>
+
+        <div class="about-compare">
+          <div class="compare-card">
+            <div class="compare-card__head">
+              <h3 class="compare-card__title">Mua xách tay tự phát (Zalo / Facebook)</h3>
+            </div>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-icon compare-icon--no" aria-hidden="true">✕</span>
+                <span>Giá mập mờ, thường bị đội cao hơn giá web hãng.</span>
+              </li>
+              <li>
+                <span class="compare-icon compare-icon--no" aria-hidden="true">✕</span>
+                <span>Không dùng được mã giảm giá 10% của các Fitness Influencer.</span>
+              </li>
+              <li>
+                <span class="compare-icon compare-icon--no" aria-hidden="true">✕</span>
+                <span>Khó kiểm chứng nguồn gốc, dễ gặp hàng trộn kém chất lượng.</span>
+              </li>
+              <li>
+                <span class="compare-icon compare-icon--no" aria-hidden="true">✕</span>
+                <span>Rủi ro giả danh shipper yêu cầu chuyển khoản vào tài khoản cá nhân.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="compare-card compare-card--fynity">
+            <div class="compare-card__head">
+              <h3 class="compare-card__title">Mua qua hệ thống FYNITY</h3>
+              <span class="compare-card__badge">KHUYÊN DÙNG</span>
+            </div>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-icon compare-icon--yes" aria-hidden="true">✓</span>
+                <span>Niêm yết giá kép công khai: Giá web gốc + phí ghép chuyến cố định.</span>
+              </li>
+              <li>
+                <span class="compare-icon compare-icon--yes" aria-hidden="true">✓</span>
+                <span>Hệ thống tự săn và áp sẵn mã Creator (KRISSY10, WHITNEY10, CBUM10).</span>
+              </li>
+              <li>
+                <span class="compare-icon compare-icon--yes" aria-hidden="true">✓</span>
+                <span>Hàng sẵn kho SG có Batch ID thật; hàng gom chuyến có chứng từ lô bay.</span>
+              </li>
+              <li>
+                <span class="compare-icon compare-icon--yes" aria-hidden="true">✓</span>
+                <span>Bảo vệ COD bằng mã PIN 4 số &amp; thanh toán qua cổng QR chính thức.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- KHỐI 3: QUY TRÌNH VẬN HÀNH 4 BƯỚC -->
+      <section class="about-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 / HOW IT WORKS</p>
+            <h2 class="section-title">Hành trình một món đồ từ UK/US về tay bạn</h2>
+          </div>
+          <p class="section-note">Đồng bộ kho quốc tế · Kiểm định tại Sài Gòn</p>
+        </div>
+
+        <div class="about-process-visual">
+          <img src="assets/about/anh3.jpg" alt="Khâu kiểm định sản phẩm chính hãng tại kho FYNITY">
+        </div>
+
+        <ol class="about-steps">
+          <li class="process-card">
+            <span class="process-card__num">01</span>
+            <h3 class="process-card__title">Chọn đồ hoặc dán link</h3>
+            <p class="process-card__desc">Chọn hàng sẵn kho Sài Gòn giao 24h hoặc gửi link web hãng Âu Mỹ.</p>
+          </li>
+          <li class="process-card">
+            <span class="process-card__num">02</span>
+            <h3 class="process-card__title">Áp mã &amp; Gom chuyến tuần</h3>
+            <p class="process-card__desc">Tự động trừ 10% mã Creator và ghép kiện bay mỗi Chủ Nhật để giảm 70% phí ship lẻ.</p>
+          </li>
+          <li class="process-card">
+            <span class="process-card__num">03</span>
+            <h3 class="process-card__title">Thông quan &amp; Kiểm định</h3>
+            <p class="process-card__desc">Hàng về kho Sài Gòn được kiểm tra tem mác, đối chiếu tình trạng và cấp mã lô Batch ID.</p>
+          </li>
+          <li class="process-card">
+            <span class="process-card__num">04</span>
+            <h3 class="process-card__title">Giao tận tay bằng mã PIN</h3>
+            <p class="process-card__desc">Nhận mã PIN 4 số trên web, đọc khớp với shipper rồi mới mở hộp đồng kiểm và thanh toán.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- KHỐI 4: CAM KẾT & CTA CHUYỂN ĐỔI -->
+      <section class="about-cta">
+        <img class="about-cta__bg" src="assets/about/anh1.jpg" alt="Hệ thống vận chuyển quốc tế FYNITY">
+        <div class="about-cta__inner">
+          <div class="about-cta__text">
+            <h2 class="about-cta__title">Sẵn sàng nâng cấp tủ đồ tập chuẩn hãng?</h2>
+            <p class="about-cta__desc">Khám phá ngay các mẫu sẵn kho Sài Gòn hoặc lịch gom chuyến UK/US tuần này.</p>
+          </div>
+          <div class="about-cta__actions">
+            <a href="index.html#trending" class="btn btn--primary">Khám phá sản phẩm →</a>
+            <a href="chitietsanpham.html" class="btn about-cta__btn-secondary">Xem sản phẩm nổi bật</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid grid-12">
+          <div class="footer__brand">
+            <a href="index.html" class="logo">FYNITY</a>
+            <p class="footer__slogan">Find Global Gear. Buy Local Safe.</p>
+            <p class="footer__text">Activewear chính hãng Âu Mỹ, về tay an toàn tại Việt Nam.<br>Cùng tập tốt hơn, mua sắm thông minh hơn.</p>
+            <a href="#" class="btn btn--outline btn--block">
+              Vào cộng đồng săn deal
+              <img src="assets/figma/ic-community.svg" width="17" height="17" alt="">
+            </a>
+            <p class="footer__small">Zalo / Discord · Lịch hàng về &amp; voucher thành viên</p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__heading">Hỗ trợ khách hàng</h4>
+            <ul class="footer__links">
+              <li><a href="#">Bảng quy đổi size Âu – Á</a></li>
+              <li><a href="#">Chính sách đồng kiểm &amp; video mở<br>hộp</a></li>
+              <li><a href="#">Cách tính phí ghép chuyến quốc tế</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__track">
+            <h4 class="footer__heading">Tra cứu đơn hàng &amp; chứng từ lô gom</h4>
+            <form class="track-form" action="#">
+              <input type="text" placeholder="Mã đơn hàng hoặc số điện thoại...">
+              <button type="button">Kiểm tra</button>
+            </form>
+            <p class="footer__pay-label">Thanh toán an toàn qua cổng FYNITY</p>
+            <ul class="pay-list">
+              <li>MoMo</li>
+              <li>ZaloPay</li>
+              <li>VietQR</li>
+              <li>VISA</li>
+              <li>Mastercard</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© 2026 FYNITY. All rights reserved.</p>
+          <p class="footer__safe">
+            <img src="assets/figma/ic-shield-sm.svg" width="14" height="14" alt="">
+            Bảo vệ giao nhận bằng mã PIN 4 số
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <a href="#top" class="back-to-top" aria-label="Lên đầu trang">↑</a>
+</body>
+</html>

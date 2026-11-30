@@ -10,9 +10,13 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page">
+  <input type="checkbox" id="theme-toggle" class="theme-toggle-input" hidden>
+  <input type="radio" name="country" id="country-vn" hidden checked>
+  <input type="radio" name="country" id="country-uk" hidden>
+  <input type="radio" name="country" id="country-us" hidden>
+  <div class="page" id="top">
 
-    <!-- ============ HEADER HAI TẦNG ============ -->
+    <!-- ============ HEADER HAI TẦNG (DFYNE LAYOUT) ============ -->
     <header class="site-header">
       <div class="topbar">
         <div class="topbar__inner">
@@ -24,31 +28,105 @@
           <p class="topbar__fee">Phí ghép chuyến cố định chỉ <span>207.000đ/món</span></p>
           <img src="assets/figma/ic-dot.svg" width="9" height="9" alt="">
           <p class="topbar__rate">1 USD = 25.400đ &nbsp;·&nbsp; 1 GBP = 32.500đ</p>
+          <div class="topbar__countries" aria-label="Chọn kho quốc gia">
+            <label for="country-vn">VN</label>
+            <span class="sep">|</span>
+            <label for="country-uk">UK</label>
+            <span class="sep">|</span>
+            <label for="country-us">US</label>
+          </div>
         </div>
       </div>
 
       <nav class="navbar">
         <div class="navbar__inner">
-          <a href="#" class="logo">FYNITY</a>
-          <ul class="navbar__menu">
-            <li><a href="#" class="is-green">Sẵn kho SG <small>24h</small></a></li>
-            <li><a href="#">Lịch gom chuyến</a></li>
-            <li><a href="#">Nam</a></li>
-            <li><a href="#">Nữ</a></li>
-            <li><a href="#" class="is-orange">Thương hiệu</a></li>
-          </ul>
-          <div class="navbar__spacer"></div>
-          <label class="search">
-            <img src="assets/figma/ic-search.svg" width="16" height="16" alt="">
-            <input type="text" placeholder="Tìm quần Dfyne, áo Gymshark hoặc dán link…">
-          </label>
-          <a href="#" class="navbar__icon"><img src="assets/figma/ic-user.svg" width="21" height="21" alt="Tài khoản"></a>
-          <a href="#" class="navbar__icon"><img src="assets/figma/ic-heart-nav.svg" width="21" height="21" alt="Yêu thích"></a>
-          <a href="#" class="cart-btn">
-            <img src="assets/figma/ic-cart.svg" width="21" height="21" alt="">
-            <span>Giỏ hàng</span>
-            <span class="cart-btn__count">0</span>
-          </a>
+          <div class="navbar__left">
+            <div class="menu-hover-wrap">
+              <button type="button" class="burger-btn">☰ MENU</button>
+
+              <!-- ============ BURGER MEGA-MENU (:hover) ============ -->
+              <div class="mega-menu" aria-label="Menu điều hướng chính">
+                <div class="mega-menu__head">
+                  <span class="mega-menu__eyebrow">FYNITY NAVIGATION · GLOBAL GEAR, LOCAL PRICE</span>
+                </div>
+                <div class="mega-menu__grid">
+                  <div class="mega-col">
+                    <p class="mega-col__title">Khám phá</p>
+                    <ul class="mega-list">
+                      <li><a href="#top">Trang chủ</a></li>
+                      <li><a href="about.html">Về chúng tôi</a></li>
+                      <li><a href="#trending">Sẵn kho SG 24h <span class="mega-list__badge">24h</span></a></li>
+                      <li><a href="#trending">Lịch gom chuyến US/UK</a></li>
+                      <li><a href="#safe-delivery">Chính sách đồng kiểm PIN</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="mega-col">
+                    <p class="mega-col__title">Thương hiệu</p>
+                    <ul class="mega-list">
+                      <li><a href="#trending">Gymshark</a></li>
+                      <li><a href="#trending">Dfyne</a></li>
+                      <li><a href="#trending">Oner Active</a></li>
+                      <li><a href="#trending">YoungLA</a></li>
+                      <li><a href="#trending">Norda</a></li>
+                      <li><a href="#trending">Tracksmith</a></li>
+                      <li><a href="#trending">Alphalete</a></li>
+                      <li><a href="#trending">Vuori</a></li>
+                      <li><a href="#trending" class="mega-list__accent">Xem tất cả thương hiệu →</a></li>
+                    </ul>
+                  </div>
+
+                  <div class="mega-col">
+                    <p class="mega-col__title">Danh mục</p>
+                    <ul class="mega-list">
+                      <li><a href="#trending">Đồ tập Nữ (Leggings &amp; Bra)</a></li>
+                      <li><a href="#trending">Đồ tập Nam (Áo thun &amp; Compression)</a></li>
+                      <li><a href="#trending">Quần Short &amp; Jogger</a></li>
+                      <li><a href="#trending">Giày chạy bộ / Trail</a></li>
+                      <li><a href="#trending">Áo khoác &amp; Pump Cover</a></li>
+                      <li><a href="#trending">Phụ kiện phòng tập</a></li>
+                    </ul>
+                  </div>
+
+                  <a href="chitietsanpham.html" class="mega-banner">
+                    <img class="mega-banner__img" src="assets/trangchu/seamless_impact_dfyne.jpg" alt="Black Friday đa hãng -30%">
+                    <div class="mega-banner__content">
+                      <div>
+                        <p class="mega-banner__tag">GLOBAL MULTI-BRAND SALE · UK &amp; US</p>
+                        <h3 class="mega-banner__title">BLACK FRIDAY ĐA HÃNG -30%</h3>
+                        <p class="mega-banner__desc">Gymshark · Dfyne · YoungLA · Norda — Áp thêm mã Creator -10%</p>
+                      </div>
+                      <span class="mega-banner__cta">Săn deal ngay →</span>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="navbar__center">
+            <a href="index.html" class="logo">FYNITY</a>
+          </div>
+          <div class="navbar__right">
+            <label class="search">
+              <img src="assets/figma/ic-search.svg" width="16" height="16" alt="">
+              <input type="text" placeholder="Tìm sản phẩm, hãng...">
+            </label>
+            <label for="theme-toggle" class="theme-toggle-btn" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
+              <svg class="theme-icon theme-icon--sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              <svg class="theme-icon theme-icon--moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </label>
+            <a href="#" class="navbar__icon"><img src="assets/figma/ic-user.svg" width="21" height="21" alt="Tài khoản"></a>
+            <a href="#" class="navbar__icon"><img src="assets/figma/ic-heart-nav.svg" width="21" height="21" alt="Yêu thích"></a>
+            <a href="#" class="cart-btn" aria-label="Giỏ hàng">
+              <img src="assets/figma/ic-cart.svg" width="21" height="21" alt="">
+              <span class="cart-btn__count">0</span>
+            </a>
+          </div>
         </div>
       </nav>
     </header>
@@ -72,7 +150,7 @@
             Không qua trung gian tự phát. Không lo đội giá.
           </p>
           <div class="hero__actions">
-            <a href="#" class="btn btn--primary">
+            <a href="#trending" class="btn btn--primary">
               Mua hàng sẵn kho SG
               <img src="assets/figma/ic-arrow-btn.svg" width="17" height="17" alt="">
             </a>
@@ -159,7 +237,7 @@
       </section>
 
       <!-- ============ ĐANG THỊNH HÀNH ============ -->
-      <section class="trending">
+      <section class="trending" id="trending">
         <div class="section-head">
           <div>
             <p class="eyebrow">02 / GLOBAL GEAR, LOCAL PRICE</p>
@@ -185,67 +263,107 @@
           </div>
         </div>
 
+        <div class="region-notice" aria-live="polite">
+          <span class="region-notice__dot"></span>
+          <span class="region-msg region-msg--uk">Đang xem tồn kho <strong>Anh Quốc (UK)</strong> · Hãng: Gymshark, Dfyne, Oner Active</span>
+          <span class="region-msg region-msg--us">Đang xem tồn kho <strong>Hoa Kỳ (US)</strong> · Hãng: YoungLA, Norda</span>
+        </div>
+
         <div class="products grid-12">
-          <article class="product">
+          <a href="chitietsanpham.html" class="product" data-region="vn uk">
             <div class="product__media">
               <img class="product__img" src="assets/trangchu/seamless_legging_oner.webp" alt="Effortless Seamless Leggings">
               <span class="stock stock--green"><img src="assets/figma/ic-check-green.svg" width="13" height="13" alt="">Sẵn kho SG</span>
-              <button class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></button>
+              <span class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></span>
             </div>
             <div class="product__info">
               <p class="product__brand">ONER ACTIVE</p>
               <h3 class="product__name">Effortless Seamless Leggings · Black</h3>
               <p class="product__price">1.485.000đ <s>1.650.000đ</s></p>
+              <p class="product__stock">Kho SG · Còn 12 sp</p>
               <p class="product__meta">Giá web: £40.50 (Gốc £45) · Mã lô: #OA-26-SG</p>
             </div>
-          </article>
+          </a>
 
-          <article class="product">
+          <a href="chitietsanpham.html" class="product" data-region="vn uk">
             <div class="product__media">
               <img class="product__img" src="assets/trangchu/apex_seamless_tshirt_gymshark.webp" alt="Apex Seamless T-Shirt">
               <span class="stock stock--green"><img src="assets/figma/ic-check-green.svg" width="13" height="13" alt="">Sẵn kho SG</span>
-              <button class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></button>
+              <span class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></span>
             </div>
             <div class="product__info">
               <p class="product__brand">GYMSHARK</p>
               <h3 class="product__name">Apex Seamless T-Shirt · Charcoal</h3>
               <p class="product__price">1.235.000đ <s>1.350.000đ</s></p>
+              <p class="product__stock">Kho SG · Còn 9 sp</p>
               <p class="product__meta">Giá web: $40.50 (Gốc $45) · Mã lô: #GS-26-SG</p>
             </div>
-          </article>
+          </a>
 
-          <article class="product">
+          <a href="chitietsanpham.html" class="product" data-region="vn uk">
             <div class="product__media">
               <img class="product__img" src="assets/trangchu/seamless_scrunch_legging_dfyne.jpg" alt="Impact Scrunch Leggings">
               <span class="stock stock--orange"><img src="assets/figma/ic-plane.svg" width="13" height="13" alt="">Chuyến UK #46</span>
-              <button class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></button>
+              <span class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></span>
             </div>
             <div class="product__info">
               <p class="product__brand">DFYNE</p>
               <h3 class="product__name">Impact Scrunch Leggings · Mauve</h3>
               <p class="product__price">1.430.000đ <s>1.590.000đ</s></p>
+              <p class="product__stock product__stock--flight">Kho UK · Còn 8 sp</p>
               <p class="product__meta">Giá web: £36.00 (Gốc £40) · Ghép chuyến: 120k</p>
             </div>
-          </article>
+          </a>
 
-          <article class="product">
+          <a href="chitietsanpham.html" class="product" data-region="vn us">
             <div class="product__media">
               <img class="product__img" src="assets/trangchu/475_black__supervillain_compression_tee_youngla.webp" alt="475 Supervillain Compression Tee">
               <span class="stock stock--orange"><img src="assets/figma/ic-plane.svg" width="13" height="13" alt="">Chuyến US #19</span>
-              <button class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></button>
+              <span class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></span>
             </div>
             <div class="product__info">
               <p class="product__brand">YOUNGLA</p>
               <h3 class="product__name">475 Supervillain Compression Tee</h3>
               <p class="product__price">1.070.000đ <s>1.190.000đ</s></p>
+              <p class="product__stock product__stock--flight">Kho US · Còn 5 sp</p>
               <p class="product__meta">Giá web: $31.50 (Gốc $35) · Ghép chuyến: 120k</p>
             </div>
-          </article>
+          </a>
+
+          <a href="chitietsanpham.html" class="product" data-region="vn us">
+            <div class="product__media">
+              <img class="product__img" src="assets/chitietsanpham/full.webp" alt="Norda 001A Trail Running">
+              <span class="stock stock--orange"><img src="assets/figma/ic-plane.svg" width="13" height="13" alt="">Chuyến US #19</span>
+              <span class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></span>
+            </div>
+            <div class="product__info">
+              <p class="product__brand">NORDA</p>
+              <h3 class="product__name">001A Trail Running · Fireclay</h3>
+              <p class="product__price">7.000.000đ <s>7.250.000đ</s></p>
+              <p class="product__stock product__stock--flight">Kho US · Còn 6 sp</p>
+              <p class="product__meta">Giá web: $265.00 · Kiểm định chính hãng</p>
+            </div>
+          </a>
+
+          <a href="chitietsanpham.html" class="product" data-region="vn us">
+            <div class="product__media">
+              <img class="product__img" src="assets/trangchu/youngla_pumpcover.jpg" alt="YoungLA Pump Cover Oversized Tee">
+              <span class="stock stock--green"><img src="assets/figma/ic-check-green.svg" width="13" height="13" alt="">Sẵn kho SG</span>
+              <span class="product__fav"><img src="assets/figma/ic-heart.svg" width="18" height="18" alt="Lưu"></span>
+            </div>
+            <div class="product__info">
+              <p class="product__brand">YOUNGLA</p>
+              <h3 class="product__name">4180 Immortal Pump Cover · Onyx</h3>
+              <p class="product__price">1.150.000đ <s>1.280.000đ</s></p>
+              <p class="product__stock">Kho SG &amp; US · Còn 7 sp</p>
+              <p class="product__meta">Giá web: $34.20 (Gốc $38) · Mã lô: #YL-26-SG</p>
+            </div>
+          </a>
         </div>
       </section>
 
       <!-- ============ FYNITY SAFE-DELIVERY ============ -->
-      <section class="safe">
+      <section class="safe" id="safe-delivery">
         <div class="safe__head">
           <div class="safe__icon"><img src="assets/figma/ic-shield-lg.svg" width="24" height="24" alt=""></div>
           <div class="safe__heading">
@@ -329,5 +447,6 @@
     </footer>
 
   </div>
+  <a href="#top" class="back-to-top" aria-label="Lên đầu trang">↑</a>
 </body>
 </html>
