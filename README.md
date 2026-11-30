@@ -36,6 +36,7 @@ Toàn bộ kế hoạch phân công, hạn chót (Deadline) và nhật ký báo 
 👉 **Chi tiết đầu việc & Báo cáo từng nhiệm vụ:** Xem tại tab **[Issues (7 đầu việc)](https://github.com/Jtsubryanx/INTERN_01/issues)**
 ### 🌐 Xem trước Website (Live Demo)
 - 👉 [Mở Trang chủ](https://jtsubryanx.github.io/INTERN_01/04_SourceCode/trangchu_chitietsp_phamcongmanh/html&CSS_PCM/index.html)
-- 👉 [Mở Trang chi tiết sản phẩm](https://jtsubryanx.github.io/INTERN_01/04_SourceCode/trangchu_chitietsp_phamcongmanh/chitietsanpham.html)
+- 👉 [Mở Trang chi tiết sản phẩm](https://jtsubryanx.github.io/INTERN_01/04_SourceCode/trangchu_chitietsp_phamcongmanh/html&CSS_PCM/chitietsanpham.html)
+- 👉 [Về chúng tôi](https://jtsubryanx.github.io/INTERN_01/04_SourceCode/trangchu_chitietsp_phamcongmanh/html&CSS_PCM/about.html)
 - 👉 [Mở Trang danh sách sản phẩm]()
 - 👉 [Mở Trang giỏ hàng]()
