@@ -34,3 +34,8 @@ Toàn bộ kế hoạch phân công, hạn chót (Deadline) và nhật ký báo 
 👉 **Link FigJam:** Xem tại tab **[Persona&Flowchart](https://www.figma.com/board/DK1frSRjF7IzJ9yCEfS2Ih/THIETKEPERSONAFLOWCHART_WEBBANDOTHETHAO_NHOM3?node-id=0-1&p=f)**
 👉 **Bảng quản lý tiến độ:** Xem tại tab **[Projects](https://github.com/Jtsubryanx/INTERN_01/projects)**
 👉 **Chi tiết đầu việc & Báo cáo từng nhiệm vụ:** Xem tại tab **[Issues (7 đầu việc)](https://github.com/Jtsubryanx/INTERN_01/issues)**
+### 🌐 Xem trước Website (Live Demo)
+- 👉 [Mở Trang chủ](https://jtsubryanx.github.io/INTERN_01/04_SourceCode/trangchu_chitietsp_phamcongmanh/index.html)
+- 👉 [Mở Trang chi tiết sản phẩm](https://jtsubryanx.github.io/INTERN_01/04_SourceCode/trangchu_chitietsp_phamcongmanh/chitietsanpham.html)
+- 👉 [Mở Trang danh sách sản phẩm]()
+- 👉 [Mở Trang giỏ hàng]()
