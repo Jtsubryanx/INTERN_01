@@ -40,7 +40,8 @@
   --font: "Inter", Arial, sans-serif;
 }
 
-/* Light Mode override (Pure CSS :has) */
+/* Light Mode override (Multi-page [data-theme="light"] & Pure CSS :has) */
+:root[data-theme="light"],
 :root:has(#theme-toggle:checked) {
   --bg-page: #f5f5f7;
   --bg-header: #ffffff;
@@ -60,15 +61,21 @@
   --card-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
+:root[data-theme="light"] .site-header,
 :root:has(#theme-toggle:checked) .site-header {
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
 }
+:root[data-theme="light"] .mega-menu,
 :root:has(#theme-toggle:checked) .mega-menu {
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
 }
+:root[data-theme="light"] .back-to-top,
 :root:has(#theme-toggle:checked) .back-to-top {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
 }
+:root[data-theme="light"] .navbar__icon img,
+:root[data-theme="light"] .btn--outline img,
+:root[data-theme="light"] .product__fav img,
 :root:has(#theme-toggle:checked) .navbar__icon img,
 :root:has(#theme-toggle:checked) .btn--outline img,
 :root:has(#theme-toggle:checked) .product__fav img {
@@ -351,7 +358,9 @@ body:has(#country-us:checked) label[for="country-us"] {
 }
 .theme-toggle-btn:hover { color: var(--accent); }
 .theme-icon--moon { display: none; }
+:root[data-theme="light"] .theme-icon--sun,
 :root:has(#theme-toggle:checked) .theme-icon--sun  { display: none; }
+:root[data-theme="light"] .theme-icon--moon,
 :root:has(#theme-toggle:checked) .theme-icon--moon { display: block; }
 
 .navbar__icon {
